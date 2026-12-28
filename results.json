@@ -1,0 +1,676 @@
+{
+ "source": "robocurve/replicate, papers/bitter-lesson/figure-2/robodojo-milestone-mix.json",
+ "tasks": [
+  "Cap Pen",
+  "Pack And Pour Fruit",
+  "Sort Objects",
+  "Stack Bowls",
+  "Stand Up Bottles",
+  "Store In Safe"
+ ],
+ "configs": [
+  {
+   "config": "gemini-4-argon|high|priority",
+   "score": 48.4,
+   "ci_same": [
+    43.37,
+    53.25
+   ],
+   "by_task": [
+    42.25,
+    36.0,
+    72.15,
+    77.5,
+    7.5,
+    55.0
+   ],
+   "sd2_by_task": [
+    911.8,
+    720.0,
+    768.6,
+    1703.9,
+    19.7,
+    697.4
+   ],
+   "rank_same": [
+    1,
+    5
+   ],
+   "rank_new": [
+    1,
+    10
+   ]
+  },
+  {
+   "config": "claude-opus-5-5|xhigh|fast",
+   "score": 48.27,
+   "ci_same": [
+    44.91,
+    51.64
+   ],
+   "by_task": [
+    48.25,
+    35.0,
+    59.85,
+    100.0,
+    9.0,
+    37.5
+   ],
+   "sd2_by_task": [
+    321.8,
+    405.3,
+    444.2,
+    0.0,
+    135.8,
+    888.2
+   ],
+   "rank_same": [
+    1,
+    4
+   ],
+   "rank_new": [
+    1,
+    8
+   ]
+  },
+  {
+   "config": "gpt-6-astra|high|ultrafast",
+   "score": 47.08,
+   "ci_same": [
+    43.71,
+    50.38
+   ],
+   "by_task": [
+    52.75,
+    29.0,
+    50.0,
+    100.0,
+    9.5,
+    41.25
+   ],
+   "sd2_by_task": [
+    411.8,
+    220.0,
+    779.1,
+    0.0,
+    131.3,
+    676.0
+   ],
+   "rank_same": [
+    1,
+    5
+   ],
+   "rank_new": [
+    1,
+    7
+   ]
+  },
+  {
+   "config": "gpt-6-astra|xhigh|fast",
+   "score": 45.19,
+   "ci_same": [
+    42.08,
+    48.34
+   ],
+   "by_task": [
+    54.25,
+    28.0,
+    43.4,
+    97.5,
+    8.0,
+    40.0
+   ],
+   "sd2_by_task": [
+    353.4,
+    448.4,
+    326.8,
+    125.0,
+    80.0,
+    618.4
+   ],
+   "rank_same": [
+    2,
+    6
+   ],
+   "rank_new": [
+    1,
+    8
+   ]
+  },
+  {
+   "config": "gpt-6-astra|high|fast",
+   "score": 42.52,
+   "ci_same": [
+    38.33,
+    46.42
+   ],
+   "by_task": [
+    46.75,
+    29.0,
+    46.65,
+    82.5,
+    9.0,
+    41.25
+   ],
+   "sd2_by_task": [
+    558.6,
+    272.6,
+    708.2,
+    1125.0,
+    9.5,
+    610.2
+   ],
+   "rank_same": [
+    3,
+    9
+   ],
+   "rank_new": [
+    2,
+    10
+   ]
+  },
+  {
+   "config": "gpt-6.1-sol|high|fast",
+   "score": 41.69,
+   "ci_same": [
+    37.38,
+    45.85
+   ],
+   "by_task": [
+    47.0,
+    35.0,
+    45.9,
+    80.0,
+    8.5,
+    33.75
+   ],
+   "sd2_by_task": [
+    519.5,
+    626.3,
+    457.9,
+    1157.9,
+    76.6,
+    610.2
+   ],
+   "rank_same": [
+    4,
+    10
+   ],
+   "rank_new": [
+    2,
+    11
+   ]
+  },
+  {
+   "config": "gpt-6-astra|medium|standard",
+   "score": 39.98,
+   "ci_same": [
+    35.86,
+    43.92
+   ],
+   "by_task": [
+    44.0,
+    17.0,
+    42.6,
+    80.0,
+    5.0,
+    51.25
+   ],
+   "sd2_by_task": [
+    348.9,
+    169.5,
+    539.5,
+    1421.1,
+    26.3,
+    689.1
+   ],
+   "rank_same": [
+    5,
+    11
+   ],
+   "rank_new": [
+    2,
+    11
+   ]
+  },
+  {
+   "config": "gpt-6.1-sol|high|ultrafast",
+   "score": 39.83,
+   "ci_same": [
+    36.17,
+    43.28
+   ],
+   "by_task": [
+    52.5,
+    8.5,
+    39.95,
+    95.0,
+    5.5,
+    37.5
+   ],
+   "sd2_by_task": [
+    453.9,
+    108.2,
+    529.5,
+    500.0,
+    26.1,
+    822.4
+   ],
+   "rank_same": [
+    5,
+    11
+   ],
+   "rank_new": [
+    3,
+    12
+   ]
+  },
+  {
+   "config": "claude-opus-5-5|medium|standard",
+   "score": 38.84,
+   "ci_same": [
+    34.73,
+    42.99
+   ],
+   "by_task": [
+    57.25,
+    27.5,
+    43.3,
+    55.0,
+    5.0,
+    45.0
+   ],
+   "sd2_by_task": [
+    288.1,
+    272.4,
+    441.8,
+    1815.8,
+    26.3,
+    565.8
+   ],
+   "rank_same": [
+    5,
+    11
+   ],
+   "rank_new": [
+    2,
+    11
+   ]
+  },
+  {
+   "config": "claude-opus-5-5|high|fast",
+   "score": 38.22,
+   "ci_same": [
+    34.33,
+    42.05
+   ],
+   "by_task": [
+    49.25,
+    29.5,
+    39.3,
+    75.0,
+    5.0,
+    31.25
+   ],
+   "sd2_by_task": [
+    503.4,
+    320.8,
+    523.5,
+    1184.2,
+    89.5,
+    386.5
+   ],
+   "rank_same": [
+    6,
+    11
+   ],
+   "rank_new": [
+    4,
+    11
+   ]
+  },
+  {
+   "config": "gemini-3.8-flash|high|standard",
+   "score": 36.24,
+   "ci_same": [
+    32.59,
+    39.72
+   ],
+   "by_task": [
+    47.25,
+    13.5,
+    42.45,
+    82.5,
+    5.5,
+    26.25
+   ],
+   "sd2_by_task": [
+    927.6,
+    213.4,
+    270.6,
+    861.8,
+    26.1,
+    228.6
+   ],
+   "rank_same": [
+    8,
+    11
+   ],
+   "rank_new": [
+    6,
+    12
+   ]
+  },
+  {
+   "config": "claude-opus-5|medium|standard",
+   "score": 23.0,
+   "ci_same": [
+    19.0,
+    27.1
+   ],
+   "by_task": [
+    31.5,
+    17.0,
+    24.25,
+    36.25,
+    4.0,
+    25.0
+   ],
+   "sd2_by_task": [
+    526.6,
+    211.6,
+    445.5,
+    1281.2,
+    25.3,
+    723.7
+   ],
+   "rank_same": [
+    12,
+    14
+   ],
+   "rank_new": [
+    11,
+    15
+   ]
+  },
+  {
+   "config": "gpt-6-sol|high|fast",
+   "score": 21.98,
+   "ci_same": [
+    18.26,
+    25.9
+   ],
+   "by_task": [
+    43.5,
+    18.5,
+    11.85,
+    32.5,
+    8.0,
+    17.5
+   ],
+   "sd2_by_task": [
+    305.5,
+    160.8,
+    122.4,
+    1914.5,
+    16.8,
+    401.3
+   ],
+   "rank_same": [
+    12,
+    14
+   ],
+   "rank_new": [
+    11,
+    15
+   ]
+  },
+  {
+   "config": "gemini-3.6-flash|high|standard",
+   "score": 19.59,
+   "ci_same": [
+    15.62,
+    23.71
+   ],
+   "by_task": [
+    39.25,
+    9.0,
+    12.55,
+    22.5,
+    5.5,
+    28.75
+   ],
+   "sd2_by_task": [
+    750.7,
+    135.8,
+    229.0,
+    1440.8,
+    89.2,
+    544.4
+   ],
+   "rank_same": [
+    12,
+    15
+   ],
+   "rank_new": [
+    12,
+    15
+   ]
+  },
+  {
+   "config": "gpt-5.6-sol|high|fast",
+   "score": 14.89,
+   "ci_same": [
+    12.22,
+    17.81
+   ],
+   "by_task": [
+    36.5,
+    12.5,
+    5.1,
+    10.0,
+    4.0,
+    21.25
+   ],
+   "sd2_by_task": [
+    431.8,
+    125.0,
+    63.9,
+    618.4,
+    25.3,
+    281.2
+   ],
+   "rank_same": [
+    14,
+    15
+   ],
+   "rank_new": [
+    13,
+    15
+   ]
+  }
+ ],
+ "all": {
+  "n_config": 15,
+  "var_model": 0.009730375000000003,
+  "var_model_task": 0.012422169319131163,
+  "var_trial": 0.048189526315789474,
+  "task_share_of_gap_variance": 0.8375449107200593,
+  "se_gap_same_tasks": 2.83400559620094,
+  "se_gap_new_tasks": 7.031274335642779,
+  "pairs": 105,
+  "separated_same": 69,
+  "separated_same_holm": 51,
+  "separated_new": 22,
+  "separated_new_holm": 0
+ },
+ "allocation": [
+  {
+   "tasks": 6,
+   "trials_per_task": 20,
+   "total": 120,
+   "se_gap": 7.03
+  },
+  {
+   "tasks": 6,
+   "trials_per_task": 40,
+   "total": 240,
+   "se_gap": 6.74
+  },
+  {
+   "tasks": 6,
+   "trials_per_task": 200,
+   "total": 1200,
+   "se_gap": 6.5
+  },
+  {
+   "tasks": 12,
+   "trials_per_task": 10,
+   "total": 120,
+   "se_gap": 5.36
+  },
+  {
+   "tasks": 20,
+   "trials_per_task": 6,
+   "total": 120,
+   "se_gap": 4.52
+  },
+  {
+   "tasks": 30,
+   "trials_per_task": 4,
+   "total": 120,
+   "se_gap": 4.04
+  },
+  {
+   "tasks": 40,
+   "trials_per_task": 3,
+   "total": 120,
+   "se_gap": 3.77
+  }
+ ],
+ "one_per_model": {
+  "n_config": 9,
+  "var_model": 0.015367177083333333,
+  "var_model_task": 0.016529293494152046,
+  "var_trial": 0.0482999171539961,
+  "task_share_of_gap_variance": 0.87252116915836,
+  "se_gap_same_tasks": 2.837249758539541,
+  "se_gap_new_tasks": 7.946548381079643,
+  "pairs": 36,
+  "separated_same": 27,
+  "separated_same_holm": 24,
+  "separated_new": 10,
+  "separated_new_holm": 0,
+  "configs": [
+   "claude-opus-5-5|xhigh|fast",
+   "claude-opus-5|medium|standard",
+   "gemini-3.6-flash|high|standard",
+   "gemini-3.8-flash|high|standard",
+   "gemini-4-argon|high|priority",
+   "gpt-5.6-sol|high|fast",
+   "gpt-6-astra|high|ultrafast",
+   "gpt-6-sol|high|fast",
+   "gpt-6.1-sol|high|fast"
+  ]
+ },
+ "drop_one_task": {
+  "Cap Pen": {
+   "n_config": 15,
+   "var_model": 0.011934835714285717,
+   "var_model_task": 0.014196881629072683,
+   "var_trial": 0.047676291228070176,
+   "task_share_of_gap_variance": 0.8562295253456998,
+   "se_gap_same_tasks": 3.087921347057602,
+   "se_gap_new_tasks": 8.143880203066887,
+   "pairs": 105,
+   "separated_same": 71,
+   "separated_same_holm": 57,
+   "separated_new": 17,
+   "separated_new_holm": 0
+  },
+  "Pack And Pour Fruit": {
+   "n_config": 15,
+   "var_model": 0.01096508035714286,
+   "var_model_task": 0.01403268711152882,
+   "var_trial": 0.05194743157894737,
+   "task_share_of_gap_variance": 0.8438146474831836,
+   "se_gap_same_tasks": 3.22327260959874,
+   "se_gap_new_tasks": 8.155993793640647,
+   "pairs": 105,
+   "separated_same": 63,
+   "separated_same_holm": 48,
+   "separated_new": 13,
+   "separated_new_holm": 0
+  },
+  "Sort Objects": {
+   "n_config": 15,
+   "var_model": 0.006438410714285714,
+   "var_model_task": 0.01397969956140351,
+   "var_trial": 0.048960175438596494,
+   "task_share_of_gap_variance": 0.8509829416095374,
+   "se_gap_same_tasks": 3.129222760961466,
+   "se_gap_new_tasks": 8.106221890210836,
+   "pairs": 105,
+   "separated_same": 63,
+   "separated_same_holm": 47,
+   "separated_new": 7,
+   "separated_new_holm": 0
+  },
+  "Stack Bowls": {
+   "n_config": 15,
+   "var_model": 0.004950223214285717,
+   "var_model_task": 0.004980010419799498,
+   "var_trial": 0.037627870175438595,
+   "task_share_of_gap_variance": 0.7258005025855337,
+   "se_gap_same_tasks": 2.74327797262467,
+   "se_gap_new_tasks": 5.238856336480865,
+   "pairs": 105,
+   "separated_same": 67,
+   "separated_same_holm": 47,
+   "separated_new": 19,
+   "separated_new_holm": 0
+  },
+  "Stand Up Bottles": {
+   "n_config": 15,
+   "var_model": 0.013860976785714288,
+   "var_model_task": 0.012699798201754384,
+   "var_trial": 0.05675585263157895,
+   "task_share_of_gap_variance": 0.8173595467908105,
+   "se_gap_same_tasks": 3.369149822479818,
+   "se_gap_new_tasks": 7.883550173198198,
+   "pairs": 105,
+   "separated_same": 69,
+   "separated_same_holm": 49,
+   "separated_new": 23,
+   "separated_new_holm": 0
+  },
+  "Store In Safe": {
+   "n_config": 15,
+   "var_model": 0.010232723214285713,
+   "var_model_task": 0.01464393899122807,
+   "var_trial": 0.046169536842105265,
+   "task_share_of_gap_variance": 0.8638260844471422,
+   "se_gap_same_tasks": 3.0387345011404094,
+   "se_gap_new_tasks": 8.234662308396947,
+   "pairs": 105,
+   "separated_same": 68,
+   "separated_same_holm": 53,
+   "separated_new": 12,
+   "separated_new_holm": 0
+  }
+ },
+ "simulation": {
+  "true_model_task": 0.012422169319131163,
+  "est_model_task_mean": 0.012367681945058027,
+  "est_model_task_90": [
+   0.008366793680822963,
+   0.016815415452462797
+  ],
+  "true_trial": 0.048189526315789474,
+  "est_trial_mean": 0.048209752522803614,
+  "coverage": {
+   "same_se_on_new_tasks": 0.584,
+   "t_on_new_tasks": 0.948
+  }
+ }
+}
